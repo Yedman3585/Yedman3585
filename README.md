@@ -2,8 +2,10 @@ Machine Learning
 
 QML 
 
-
 Combinatorial Optimization 
+
+Quantum Optimization 
+
 
 
 

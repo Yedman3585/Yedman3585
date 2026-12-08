@@ -4,7 +4,6 @@ QML
 
 Combinatorial Optimization 
 
-Quantum Optimization 
 
 
 
